@@ -1,22 +1,22 @@
 class Cozy < Formula
   desc "One binary: the cozy CLI, Calcifer, TensorD and TensorFS"
   homepage "https://github.com/cozy-creator/cozy-creator"
-  version "0.27.1"
+  version "0.28.0"
   if OS.mac?
     odie "Intel Macs aren't supported; cozy needs Apple Silicon" if Hardware::CPU.intel?
     if Hardware::CPU.arm?
-      url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.27.1/cozy-aarch64-apple-darwin.tar.gz"
-      sha256 "d4566a852c06fd748b93940fcfc79299b3308fb4efb112fe40d708a8d5845060"
+      url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.28.0/cozy-aarch64-apple-darwin.tar.gz"
+      sha256 "82da73a8528a09426ffb399e33a51696032a5ce258865793d106c290ede48309"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.27.1/cozy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "97edcaeccc198eb5f2a26d71e192421e4ff99c9fec8582ef4607a389463b931e"
+      url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.28.0/cozy-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e04bb2c75b0eb7698b2eb7fb18856adb76290860c6df2ee27473078ca8133c69"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.27.1/cozy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ca7dcaa381e44632d129f54a464a22b317cde8bd296d8115f5c595bd592dfe04"
+      url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.28.0/cozy-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5354eefb6f537ce06bd0c738b926d6e5b07cec4c9ff95e94942cb41a1b91c59e"
     end
   end
   license "MIT"
