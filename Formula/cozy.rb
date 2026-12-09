@@ -6,17 +6,17 @@ class Cozy < Formula
     odie "Intel Macs aren't supported; cozy needs Apple Silicon" if Hardware::CPU.intel?
     if Hardware::CPU.arm?
       url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.29.0/cozy-aarch64-apple-darwin.tar.gz"
-      sha256 "9d2a4b3292d0f565bedd849df34957fa6e0038d618fc01df87eed44a3e650790"
+      sha256 "15ada4ff5d3e081886f97fea1fa38b0a0a67f0e5412e3fed3e510a798b0fc5a9"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.29.0/cozy-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dfbb476ba75699385ef82861e8b0a5b0be351c874bca074d2d677187e37b4632"
+      sha256 "c7934e6d5c07d069e7dbed9d0b250bf08fab542790560df73ac7c2a3837abcac"
     end
     if Hardware::CPU.intel?
       url "https://github.com/cozy-creator/cozy-creator/releases/download/v0.29.0/cozy-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3bc4c2a35b86dcf1eaa6349c4a9aaa0bf02c26c19e9cc9d45485c71613074af6"
+      sha256 "878ec6eb5ac0ea9c64b038c4bf5eb23eecdbced6220a50301a99b690d944da7d"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
